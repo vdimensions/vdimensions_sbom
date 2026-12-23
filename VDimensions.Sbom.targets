@@ -9,6 +9,8 @@
   <Import Project="src/log4net/VDimensions.Sbom.log4net.targets" />
   <Import Project="src/Markdig/VDimensions.Sbom.Markdig.targets" />
   <Import Project="src/Microsoft.AspNetCore.OpenApi/VDimensions.Sbom.Microsoft.AspNetCore.OpenApi.targets" />
+  <Import Project="src/Microsoft.Data.SqlClient/VDimensions.Sbom.Microsoft.Data.SqlClient.targets" />
+  <Import Project="src/Microsoft.Data.Sqlite/VDimensions.Sbom.Microsoft.Data.Sqlite.targets" />
   <Import Project="src/Microsoft.SourceLink.BitBucket.Git/VDimensions.Sbom.Microsoft.SourceLink.BitBucket.Git.targets" />
   <Import Project="src/Microsoft.SourceLink.Common/VDimensions.Sbom.Microsoft.SourceLink.Common.targets" />
   <Import Project="src/Microsoft.SourceLink.Gitea/VDimensions.Sbom.Microsoft.SourceLink.Gitea.targets" />
