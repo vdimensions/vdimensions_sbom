@@ -2,27 +2,31 @@
     "max": {
         "net11.0":          "10.0.12",
 
-        "netcoreapp3.1":    "10.0.12",
+        // versions 7+ explicitly forbids netcoreapp with a custom target
+        "netcoreapp3.1":    "6.0.1",    // deprecated
+        "netcoreapp1.1":    "5.0.0",    // deprecated
 
         "netstandard2.1":   "10.0.12",
         "netstandard1.6":   "5.0.0",    // deprecated
 
         "net481":           "10.0.12",
-        "net46":            "5.0.0",    // deprecated
-
-        "":                 null
+        // versions 7+ warns when targetting net461
+        "net461":           "6.0.1",    // deprecated
+        "net46":            "5.0.0"     // deprecated
     },
     "min": {
         "net5.0":           "7.0.0",
 
-        "netcoreapp2.0":    "7.0.0",
+        // versions 7+ explicitly forbid netcoreapp with custom target
+        "netcoreapp2.0":    "6.0.0",    // deprecated
+        "netcoreapp1.0":    "1.2.0",    // deprecated
 
         "netstandard2.0":   "7.0.0",
         "netstandard1.0":   "1.2.0",    // deprecated
 
-        "net461":           "7.0.0",
-        "net45":            "1.2.0",    // deprecated
-
-        "":                 null
+        "net462":           "7.0.0",
+        // versions 7+ warns when targetting net461
+        "net461":           "6.0.0",
+        "net45":            "1.2.0"     // deprecated
     }
 }
