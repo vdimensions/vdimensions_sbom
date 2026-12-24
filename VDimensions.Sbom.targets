@@ -41,6 +41,7 @@
   <Import Project="src/System.Runtime.Serialization.Primitives/VDimensions.Sbom.System.Runtime.Serialization.Primitives.targets" />
   <Import Project="src/System.Text.RegularExpressions/VDimensions.Sbom.System.Text.RegularExpressions.targets" />
   <Import Project="src/System.Threading.Thread/VDimensions.Sbom.System.Threading.Thread.targets" />
+  <Import Project="src/System.ValueTuple/VDimensions.Sbom.System.ValueTuple.targets" />
   <Import Project="src/System.Xml.XDocument/VDimensions.Sbom.System.Xml.XDocument.targets" />
   <Import Project="src/System.Xml.XmlDocument/VDimensions.Sbom.System.Xml.XmlDocument.targets" />
   <Import Project="src/System.Xml.XmlSerializer/VDimensions.Sbom.System.Xml.XmlSerializer.targets" />
