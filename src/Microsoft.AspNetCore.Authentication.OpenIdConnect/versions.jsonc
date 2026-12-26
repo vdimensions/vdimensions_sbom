@@ -1,0 +1,13 @@
+{
+  "max": {
+    "netcoreapp3.0":  "2.3.15",
+    "netstandard2.1": "2.3.15",
+    "net481":         "2.3.15"
+  },
+  "min": {
+    "netcoreapp3.1":  null,
+    "netcoreapp2.0":  "2.2.0",  // vulnerable
+    "netstandard2.0": "2.2.0",  // vulnerable
+    "net461":         "2.2.0"   // vulnerable
+  }
+}

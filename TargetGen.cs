@@ -198,7 +198,7 @@ static void WriteProjectFile(Options options, string name, StreamWriter writer)
   <PropertyGroup>
     <OutputType>Library</OutputType>
     <Description>
-      VDimensions SBOM wrapper for the '{0} dependency.
+      VDimensions SBOM wrapper for the '{0}' dependency.
     </Description>
   </PropertyGroup>
 </Project>
@@ -210,7 +210,7 @@ static void CreateMainTarget(Options options, IReadOnlyCollection<string> target
     var slnxFile = $"{options.BrandPrefix}targets";
     WriteToFile(slnxFile, (writer) => {
         writer.WriteLine("<Project>");
-        foreach (var target in targets)
+        foreach (var target in targets.OrderBy(x => x))
         {
             var targetPath = target.StartsWith(currentDirectory, StringComparison.Ordinal)
                 ? target.Substring(currentDirectory.Length).TrimStart('/').TrimStart('\\')
@@ -226,7 +226,7 @@ static void CreateSlnx(Options options, IReadOnlyCollection<string> projects, st
     var slnxFile = $"{options.BrandPrefix}slnx";
     WriteToFile(slnxFile, (writer) => {
         writer.WriteLine("<Solution>");
-        foreach (var project in projects)
+        foreach (var project in projects.OrderBy(x => x))
         {
             var projectPath = project.StartsWith(currentDirectory, StringComparison.Ordinal)
                 ? project.Substring(currentDirectory.Length).TrimStart('/').TrimStart('\\')

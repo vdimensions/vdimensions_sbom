@@ -1,0 +1,34 @@
+{
+  "max": {
+    "net11.0":        "11.0.1",
+    
+    "netcoreapp3.1":  "6.0.2",
+    "netcoreapp1.1":  "5.0.0",  // deprecated
+    
+    "netstandard2.1": "6.0.2",
+    "netstandard1.6": "5.0.0",  // deprecated
+    
+    "net481":         "9.0.0",
+    "net461":         "6.0.2",
+    "net46":          "5.0.0"   // deprecated
+  },
+  "min": {
+    "net11.0":        "11.0.0",
+    "net10.0":        "10.0.0",
+    "net9.0":         "9.0.0",
+    "net8.0":         "8.0.0",
+    "net7.0":         "7.0.0",
+    "net6.0":         "6.0.0",
+    "net5.0":         "1.2.0",
+    
+    "netcoreapp2.0":  "1.5.0",
+    "netcoreapp1.0":  "1.2.0",
+
+    "netstandard2.0": "1.5.0",
+    "netstandard1.1": "1.2.0",
+
+    "net462":         "7.0.0",
+    "net461":         "1.8.1",
+    "net45":          "1.2.0"
+  }
+}
