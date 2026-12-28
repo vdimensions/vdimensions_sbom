@@ -6,15 +6,16 @@
     "net7.0":           "8.0.1",
     "net5.0":           "6.0.3",
     
-    "netcoreapp3.1":    "3.1.32",
+    "netcoreapp3.1":    "6.0.3",
     "netcoreapp3.0":    "3.0.3",
     "netcoreapp1.1":    "1.1.2",    // deprecated
     
-    "netstandard2.1":   "3.1.32",
+    "netstandard2.1":   "6.0.3",
     "netstandard2.0":   "3.0.3",
     "netstandard1.6":   "1.1.2",    // deprecated
     
     "net481":           "11.0.1",
+    "net461":           "6.0.3",
     "net46":            "1.1.2"     // deprecated
   },
   "min": {

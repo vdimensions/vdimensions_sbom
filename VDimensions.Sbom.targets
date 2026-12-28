@@ -43,8 +43,13 @@
   <Import Project="src/microsoft/aspnetcore/impl/Microsoft.AspNetCore/VDimensions.Sbom.Microsoft.AspNetCore.targets" />
   <Import Project="src/microsoft/data/Microsoft.Data.SqlClient/VDimensions.Sbom.Microsoft.Data.SqlClient.targets" />
   <Import Project="src/microsoft/data/Microsoft.Data.Sqlite/VDimensions.Sbom.Microsoft.Data.Sqlite.targets" />
+  <Import Project="src/microsoft/extensions/abstractions/Microsoft.Extensions.Caching.Abstractions/VDimensions.Sbom.Microsoft.Extensions.Caching.Abstractions.targets" />
   <Import Project="src/microsoft/extensions/abstractions/Microsoft.Extensions.Logging.Abstractions/VDimensions.Sbom.Microsoft.Extensions.Logging.Abstractions.targets" />
   <Import Project="src/microsoft/extensions/impl/Microsoft.Extensions.Caching.Memory/VDimensions.Sbom.Microsoft.Extensions.Caching.Memory.targets" />
+  <Import Project="src/microsoft/extensions/impl/Microsoft.Extensions.Configuration.Binder/VDimensions.Sbom.Microsoft.Extensions.Configuration.Binder.targets" />
+  <Import Project="src/microsoft/extensions/impl/Microsoft.Extensions.Configuration.EnvironmentVariables/VDimensions.Sbom.Microsoft.Extensions.Configuration.EnvironmentVariables.targets" />
+  <Import Project="src/microsoft/extensions/impl/Microsoft.Extensions.Configuration.FileExtensions/VDimensions.Sbom.Microsoft.Extensions.Configuration.FileExtensions.targets" />
+  <Import Project="src/microsoft/extensions/impl/Microsoft.Extensions.Configuration.Json/VDimensions.Sbom.Microsoft.Extensions.Configuration.Json.targets" />
   <Import Project="src/microsoft/extensions/impl/Microsoft.Extensions.Logging/VDimensions.Sbom.Microsoft.Extensions.Logging.targets" />
   <Import Project="src/microsoft/sourcelink/Microsoft.SourceLink.BitBucket.Git/VDimensions.Sbom.Microsoft.SourceLink.BitBucket.Git.targets" />
   <Import Project="src/microsoft/sourcelink/Microsoft.SourceLink.Common/VDimensions.Sbom.Microsoft.SourceLink.Common.targets" />

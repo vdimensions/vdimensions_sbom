@@ -4,12 +4,14 @@
     "net9.0":         "10.0.16",
     "net7.0":         "8.0.1",
     "net6.0":         "7.0.0",
-    // "net5.0":         "7.0.0",
+    "net5.0":         "6.0.3",
     
-    "netcoreapp3.1":  "3.1.12",
+    "netcoreapp3.1":  "6.0.3",
+    "netcoreapp2.2":  "3.1.12",
     "netcoreapp1.1":  "1.1.2",  // deprecated
     
-    "netstandard2.1": "3.1.12",
+    "netstandard2.1": "6.0.3",
+    "netstandard2.0": "3.1.12",
     "netstandard1.6": "1.1.2",  // deprecated
     
     "net481":         "10.0.0",

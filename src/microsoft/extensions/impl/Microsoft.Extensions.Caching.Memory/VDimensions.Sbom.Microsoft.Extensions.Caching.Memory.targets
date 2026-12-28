@@ -62,31 +62,31 @@
     </When>
     <When Condition=" '$(TargetFramework)' == 'net5.0' ">
       <ItemGroup Condition=" '$(ManagePackageVersionsCentrally)' == 'true' ">
-        <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="7.0.0" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
+        <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="6.0.3" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
         <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="5.0.0" Condition=" '$(OutputType)' == 'Library' AND '$(IsTestProject)' != 'true' " />
       </ItemGroup>
       <ItemGroup Condition=" '$(ManagePackageVersionsCentrally)' != 'true' ">
-        <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="7.0.0" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
+        <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="6.0.3" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
         <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="5.0.0" Condition=" '$(OutputType)' == 'Library' AND '$(IsTestProject)' != 'true' " />
       </ItemGroup>
     </When>
     <When Condition=" '$(TargetFramework)' == 'netcoreapp3.1' ">
       <ItemGroup Condition=" '$(ManagePackageVersionsCentrally)' == 'true' ">
-        <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="3.1.12" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
+        <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="6.0.3" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
         <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="3.1.0" Condition=" '$(OutputType)' == 'Library' AND '$(IsTestProject)' != 'true' " />
       </ItemGroup>
       <ItemGroup Condition=" '$(ManagePackageVersionsCentrally)' != 'true' ">
-        <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="3.1.12" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
+        <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="6.0.3" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
         <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="3.1.0" Condition=" '$(OutputType)' == 'Library' AND '$(IsTestProject)' != 'true' " />
       </ItemGroup>
     </When>
     <When Condition=" '$(TargetFramework)' == 'netcoreapp3.0' ">
       <ItemGroup Condition=" '$(ManagePackageVersionsCentrally)' == 'true' ">
-        <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="3.1.12" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
+        <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="6.0.3" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
         <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="3.0.0" Condition=" '$(OutputType)' == 'Library' AND '$(IsTestProject)' != 'true' " />
       </ItemGroup>
       <ItemGroup Condition=" '$(ManagePackageVersionsCentrally)' != 'true' ">
-        <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="3.1.12" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
+        <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="6.0.3" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
         <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="3.0.0" Condition=" '$(OutputType)' == 'Library' AND '$(IsTestProject)' != 'true' " />
       </ItemGroup>
     </When>
@@ -142,11 +142,11 @@
     </When>
     <When Condition=" '$(TargetFramework)' == 'netstandard2.1' ">
       <ItemGroup Condition=" '$(ManagePackageVersionsCentrally)' == 'true' ">
-        <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="3.1.12" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
+        <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="6.0.3" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
         <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="3.1.0" Condition=" '$(OutputType)' == 'Library' AND '$(IsTestProject)' != 'true' " />
       </ItemGroup>
       <ItemGroup Condition=" '$(ManagePackageVersionsCentrally)' != 'true' ">
-        <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="3.1.12" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
+        <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="6.0.3" Condition=" '$(OutputType)' != 'Library' OR '$(IsTestProject)' == 'true' " />
         <PackageReference Update="Microsoft.Extensions.Caching.Memory" Version="3.1.0" Condition=" '$(OutputType)' == 'Library' AND '$(IsTestProject)' != 'true' " />
       </ItemGroup>
     </When>
