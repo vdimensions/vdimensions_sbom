@@ -13,8 +13,8 @@
   <Import Project="src/framework/System.Reflection.Metadata/VDimensions.Sbom.System.Reflection.Metadata.targets" />
   <Import Project="src/framework/System.Resources.ResourceManager/VDimensions.Sbom.System.Resources.ResourceManager.targets" />
   <Import Project="src/framework/System.Runtime.Serialization.Primitives/VDimensions.Sbom.System.Runtime.Serialization.Primitives.targets" />
+  <Import Project="src/framework/System.Text.Json/VDimensions.Sbom.System.Text.Json.targets" />
   <Import Project="src/framework/System.Text.RegularExpressions/VDimensions.Sbom.System.Text.RegularExpressions.targets" />
-  <Import Project="src/framework/System.Threading.Tasks.Unofficial/VDimensions.Sbom.System.Threading.Tasks.Unofficial.targets" />
   <Import Project="src/framework/System.Threading.Thread/VDimensions.Sbom.System.Threading.Thread.targets" />
   <Import Project="src/framework/System.Tuple/VDimensions.Sbom.System.Tuple.targets" />
   <Import Project="src/framework/System.ValueTuple/VDimensions.Sbom.System.ValueTuple.targets" />
@@ -82,6 +82,7 @@
   <Import Project="src/vendor/NUnit/VDimensions.Sbom.NUnit.override.targets" />
   <Import Project="src/vendor/NUnit3TestAdapter/VDimensions.Sbom.NUnit3TestAdapter.targets" />
   <Import Project="src/vendor/Portable.ConcurrentDictionary/VDimensions.Sbom.Portable.ConcurrentDictionary.targets" />
+  <Import Project="src/vendor/System.Threading.Tasks.Unofficial/VDimensions.Sbom.System.Threading.Tasks.Unofficial.targets" />
   <Import Project="src/vendor/TagLibSharp/VDimensions.Sbom.TagLibSharp.targets" />
   <Import Project="src/vendor/YamlDotNet/VDimensions.Sbom.YamlDotNet.targets" />
 </Project>
