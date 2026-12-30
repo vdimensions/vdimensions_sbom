@@ -1,0 +1,6 @@
+<Project>
+  <ItemGroup>
+    <PackageReference Include="System.Configuration.ConfigurationManager" />
+    <Reference Include="System.Configuration" Condition=" '$(TargetFrameworkIdentifier)' == '.NETFramework' " />
+  </ItemGroup>
+</Project>
